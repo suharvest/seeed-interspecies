@@ -1,0 +1,1 @@
+import{r as e}from"./forum.BuR4yRcL.js";async function t(){return(await e()).flatMap(e=>e.article?[e.article]:[])}export{t};

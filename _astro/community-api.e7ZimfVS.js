@@ -1,1 +1,0 @@
-import{r as e}from"./forum.CZc-Gdzx.js";async function t(){return(await e()).flatMap(e=>e.article?[e.article]:[])}export{t};
